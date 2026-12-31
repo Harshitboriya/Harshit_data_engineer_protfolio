@@ -1,0 +1,55 @@
+{
+"name":"Harshit Boriya","role":"Data Engineer","profileImage":"/harshit.jfif","location":"Indore, India",
+"email":"harshitboriya02@gmail.com","phone":"+91 9179740745",
+"github":"https://github.com/Harshitboriya","linkedin":"https://linkedin.com/in/harshit-boriya",
+"careerStart":"2024-02",
+"summary":"I design and optimize end-to-end ETL/ELT pipelines and cloud data platforms on Microsoft Fabric, Azure and AWS, with a focus on reliable, scalable and secure data.",
+"skills":{
+"Programming and big data":["Python","PySpark","Spark SQL","SQL","PL/pgSQL","pandas","NumPy","Web scraping","JSON parsing","Multithreading"],
+"Microsoft Fabric":["Fabric Data Factory","OneLake","Lakehouse","Warehouse","Notebooks","Data Pipelines","Delta Lake","Medallion Architecture","Workspaces","RBAC","RLS"],
+"Azure":["Data Factory","Databricks","Synapse Analytics","Blob Storage","ADLS Gen2","Machine Learning","AI Search","Azure OpenAI","Event Hubs"],
+"AWS":["S3","EC2","Lambda","Glue","Athena","SQS","DLQ","SNS","SES","ECS","ECR","RDS","Aurora PostgreSQL","Redshift","DynamoDB","CloudWatch","MWAA","IAM"],
+"Data engineering":["ETL/ELT","Incremental and full loads","Upsert/MERGE","Star and Snowflake schemas","Data warehousing","Lakehouse","Data quality","ABC framework","Source-to-target mapping","Data migration","Reconciliation","Data governance","Event-driven ingestion"],
+"Databases":["PostgreSQL","MySQL","Oracle","Teradata","Snowflake","DynamoDB"],
+"DevOps and tools":["Apache Airflow","Docker","Git","Bitbucket","REST APIs (OAuth)","CloudWatch","Power BI","DAX","Excel"],
+"AI/ML exposure":["RAG pipelines","Embeddings","Azure OpenAI","Azure AI Search","LangGraph (architecture)","XGBoost","LightGBM","Prophet"]},
+"experience":[
+{"company":"Bestpeers Infosystem","place":"Indore","title":"Data Engineer","period":"Feb 2026 – Present","points":[
+"Build end-to-end data solutions with Microsoft Fabric, Azure, AWS, PySpark and PostgreSQL.",
+"Onboard historical D365 data via Azure Synapse for an Agentic AI Accounts Receivable POC.",
+"Develop PL/pgSQL procedures, data models, source-to-target mappings and dependency-driven loads.",
+"Implement an Audit, Balance and Control framework with rejected-record tracking and reconciliation.",
+"Build Fabric and PySpark pipelines (Bronze/Silver/Gold) and Power BI datasets for healthcare staffing.",
+"Work on a RAG proof of concept with Azure AI Search and Azure OpenAI; support production and Agile delivery."]},
+{"company":"The Rapid Hire","place":"Indore","title":"Data Engineer","period":"Dec 2024 – Feb 2026","points":[
+"Built ETL/ELT pipelines with ADF, Databricks, PySpark and SQL for structured and semi-structured data.",
+"Delivered healthcare pipelines (Member, Provider, Claims) on ADLS Gen2, Delta Lake and Synapse.",
+"Implemented watermark-based incremental loads, cleansing, deduplication and validation.",
+"Maintained Airflow workflows with dependencies, retries and failure handling.",
+"Ran data-quality and reconciliation checks; collaborated in Agile/Scrum teams."]},
+{"company":"P-MARQ","place":"New Delhi","title":"Data Engineer","period":"Feb 2024 – Dec 2024","points":[
+"Built ETL pipelines and Python ingestion from REST APIs and web scraping for cybersecurity data.",
+"Parsed and validated JSON, storing date-partitioned datasets in Amazon S3.",
+"Deployed Docker jobs on EC2 refreshing every five minutes, with CloudWatch and SNS alerts.",
+"Optimized SQL queries, designed data models and added data-quality checks."]}],
+"projects":[
+{"name":"Agentic AI Accounts Receivable (Cash Application) POC","date":"Current","tags":["AWS","PostgreSQL","AI"],
+"about":"Helps finance analysts match incoming payments to open invoices using AI-assisted matching with human approval.",
+"points":["Raw-to-main layered pipeline using stored procedures for cleansing, type conversion and validation.","ABC framework: run audit, control results, reject details and reconciliation."],
+"tech":["PostgreSQL","Python","SQL","D365/Synapse","AWS"]},
+{"name":"Healthcare Staffing Optimization Platform","date":"2026","tags":["Fabric","Azure","AI"],
+"about":"Central view of required versus available nurses, shortages, ratio compliance and upcoming demand.",
+"points":["Batch ingestion with Fabric Data Factory; real-time Event Hub architecture.","Medallion layers with star schemas, Power BI KPIs, RBAC and RLS.","Forecasting features for a proposed Azure ML design and a RAG POC."],
+"tech":["Fabric","PySpark","Delta Lake","Power BI","Azure OpenAI","Airflow"]},
+{"name":"Healthcare Claims Data Pipeline","date":"Sep 2025","tags":["Azure"],
+"about":"Claims, member and provider data from APIs, databases and CSVs, curated for reporting.",
+"points":["Watermark-based ingestion to ADLS Gen2 and PySpark transformations in Databricks.","Gold datasets for Synapse and Snowflake; 40% better processing efficiency."],
+"tech":["ADF","Databricks","Delta Lake","Synapse","Snowflake"]},
+{"name":"Cybersecurity Data Ingestion and Automation","date":"Jan 2026","tags":["AWS","Python"],
+"about":"Automated collection of Certificate Transparency logs, domain data and certificate metadata.",
+"points":["Validated data stored in date-partitioned S3; Docker on EC2 refreshing every five minutes.","CloudWatch and SNS failure alerts within a 10-minute window."],
+"tech":["Python","REST APIs","EC2","S3","SNS","Docker"]}],
+"education":[
+{"school":"CDAC, Bangalore","degree":"PG Diploma in Advanced Computing","period":"Sep 2023 – Feb 2024"},
+{"school":"Swami Vivekanand College of Engineering (RGPV), Indore","degree":"B.Tech, Electronics and Communication","period":"Sep 2019 – Jun 2023"}]
+}
