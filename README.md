@@ -1,26 +1,37 @@
-# Harshit Boriya – Portfolio (React + Vite)
+# Harshit Boriya — Data Engineer Portfolio
 
-## Run locally (Node.js 18 or newer)
-    npm install
-    npm run dev        # open the URL shown, usually http://localhost:5173
+Existing React 18 + Vite portfolio. Portfolio content is maintained in `public/data.json`; replace `public/harshit.jfif` and `public/resume.pdf` to update the profile photo or resume.
 
-## Edit content
-All text is in `public/data.json`. Replace `public/resume.pdf` to update the download.
+## Run locally
 
-## Push to GitHub
-Create an empty repository named `portfolio` on GitHub, then:
+Requires Node.js 18 or newer:
 
-    git init
-    git add .
-    git commit -m "Portfolio website"
-    git branch -M main
-    git remote add origin https://github.com/Harshitboriya/portfolio.git
-    git push -u origin main
+```powershell
+npm install
+npm run dev
+```
 
-## Deploy (Vercel)
-1. Sign in at vercel.com with GitHub.
-2. Add New > Project > import `portfolio`.
-3. Keep the detected Vite settings and click Deploy.
-4. Share the link with recruiters. Each later `git push` redeploys the site.
+## Build and preview
 
-Netlify also works: build command `npm run build`, publish folder `dist`.
+```powershell
+npm run build
+npm run preview
+```
+
+## GitHub Pages deployment
+
+Vite is configured for the repository path `/Harshit_data_engineer_protfolio/`. The GitHub Actions workflow builds the app and deploys `dist` when changes are pushed to `main` or `master`.
+
+1. Push this project to `https://github.com/Harshitboriya/Harshit_data_engineer_protfolio`.
+2. In the repository, open **Settings → Pages**.
+3. Set **Build and deployment → Source** to **GitHub Actions**.
+4. Open **Actions** and wait for **Deploy portfolio to GitHub Pages** to complete.
+5. Visit <https://harshitboriya.github.io/Harshit_data_engineer_protfolio/>.
+
+After the initial setup, pushes to the deployment branch trigger a new build and deployment automatically.
+
+## Interactive demos and data
+
+- “Ask about Harshit” uses keyword matching against `public/data.json`; no external AI service or API key is used.
+- Architecture diagrams, pipeline builder, SQL view, and monitoring metrics are demonstrations. They do not connect to a production data platform or execute real jobs or SQL.
+- Update verified personal information in `public/data.json`; avoid adding unverified metrics or experience.
